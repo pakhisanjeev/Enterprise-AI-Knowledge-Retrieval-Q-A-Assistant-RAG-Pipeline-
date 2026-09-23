@@ -1,0 +1,16 @@
+ACME Corp Enterprise Remote Work Policy
+
+1. Overview
+This document outlines the guidelines and procedures for remote work at ACME Corp. The company supports a hybrid work environment allowing employees to work remotely up to 3 days per week.
+
+2. Eligibility
+All full-time employees who have completed their 90-day probationary period are eligible for remote work, subject to manager approval.
+
+3. Equipment and Security
+Employees will be provided with a company laptop. Use of personal devices for company work is strictly prohibited. Employees must connect via the corporate VPN at all times when working remotely.
+
+4. Working Hours
+Core working hours are between 10:00 AM and 3:00 PM in the employee's local time zone. Employees are expected to be online and available for meetings during these hours.
+
+5. Expense Reimbursement
+ACME Corp provides a monthly stipend of $50 to cover internet and home office expenses. Receipts are not required for this standard stipend.
